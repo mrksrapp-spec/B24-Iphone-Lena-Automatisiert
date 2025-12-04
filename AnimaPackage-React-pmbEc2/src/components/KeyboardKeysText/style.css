@@ -1,0 +1,100 @@
+.keyboard-keys-text {
+  border-radius: 6px;
+  position: relative;
+  width: 30px;
+}
+
+.keyboard-keys-text .symbol {
+  align-items: center;
+  display: flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 24px;
+  font-weight: 400;
+  height: 41px;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: normal;
+  text-align: center;
+  width: 30.5px;
+}
+
+.keyboard-keys-text .text-wrapper {
+  align-items: center;
+  display: flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 24px;
+  font-weight: 400;
+  height: 41px;
+  justify-content: center;
+  left: calc(50.00% - 15px);
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: calc(50.00% - 20px);
+  width: 30px;
+}
+
+.keyboard-keys-text .secondary-symbol {
+  align-items: center;
+  display: flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 10.5px;
+  font-weight: 400;
+  height: 14px;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: normal;
+  opacity: 0.8;
+  position: absolute;
+  right: 1px;
+  text-align: right;
+  top: 1px;
+  width: 14px;
+}
+
+.keyboard-keys-text.off {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  top: 81px;
+}
+
+.keyboard-keys-text.on {
+  height: 41px;
+  top: 20px;
+}
+
+.keyboard-keys-text.light {
+  background-color: #ffffff;
+  left: 20px;
+}
+
+.keyboard-keys-text.dark {
+  background-color: #2e3133;
+  left: 70px;
+}
+
+.keyboard-keys-text.light .symbol {
+  color: #191c1e;
+}
+
+.keyboard-keys-text.dark .symbol {
+  color: #f0f0f3;
+}
+
+.keyboard-keys-text.light .text-wrapper {
+  color: #191c1e;
+}
+
+.keyboard-keys-text.dark .text-wrapper {
+  color: #f0f0f3;
+}
+
+.keyboard-keys-text.light .secondary-symbol {
+  color: #191c1e;
+}
+
+.keyboard-keys-text.dark .secondary-symbol {
+  color: #f0f0f3;
+}

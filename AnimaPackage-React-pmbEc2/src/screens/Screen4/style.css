@@ -1,0 +1,870 @@
+.screen-4 {
+  background-color: var(--white);
+  min-height: 844px;
+  min-width: 390px;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.screen-4 .button-circle-send-3 {
+  align-items: center;
+  background-color: var(--primary);
+  border-radius: 52px;
+  display: flex;
+  height: 52px;
+  justify-content: center;
+  left: 321px;
+  position: absolute;
+  top: 773px;
+  width: 52px;
+}
+
+.screen-4 .icon-send-message-3 {
+  height: 24px;
+  position: relative;
+  width: 24px;
+}
+
+.screen-4 .vector-13 {
+  height: 78.25%;
+  left: 10.00%;
+  position: absolute;
+  top: 12.18%;
+  width: 78.00%;
+}
+
+.screen-4 .vector-14 {
+  height: 29.77%;
+  left: 37.77%;
+  position: absolute;
+  top: 32.91%;
+  width: 29.45%;
+}
+
+.screen-4 .input-send-3 {
+  align-items: center;
+  background-color: #f8f8fa;
+  border-radius: 52px;
+  display: flex;
+  gap: 10px;
+  height: 52px;
+  left: calc(50.00% - 177px);
+  padding: 0px 10px 0px 18px;
+  position: absolute;
+  top: 773px;
+  width: 287px;
+}
+
+.screen-4 .text-wrapper-22 {
+  color: #b1b1b1;
+  flex: 1;
+  font-family: "Inter", Helvetica;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: normal;
+  position: relative;
+}
+
+.screen-4 .vector-wrapper-2 {
+  height: 22px;
+  position: relative;
+  width: 22px;
+}
+
+.screen-4 .vector-15 {
+  height: 78.55%;
+  left: 9.51%;
+  position: absolute;
+  top: 10.73%;
+  width: 80.97%;
+}
+
+.screen-4 .vector-16 {
+  height: 83.14%;
+  left: 8.33%;
+  position: absolute;
+  top: 8.33%;
+  width: 83.15%;
+}
+
+.screen-4 .vector-17 {
+  height: 89.58%;
+  left: 12.50%;
+  position: absolute;
+  top: 4.17%;
+  width: 72.92%;
+}
+
+.screen-4 .discussion-bubble-15 {
+  align-items: center;
+  background-color: var(--primary);
+  border-radius: 24px 0px 8px 24px;
+  display: flex;
+  left: 221px;
+  padding: 16px 18px;
+  position: absolute;
+  top: 106px;
+  width: 152px;
+}
+
+.screen-4 .text-wrapper-23 {
+  color: var(--white);
+  font-family: "Inter", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 19px;
+  margin-right: -178.00px;
+  margin-top: -1.00px;
+  position: relative;
+  width: 294px;
+}
+
+.screen-4 .rectangle-8 {
+  background-color: #f6f6f6;
+  border: 1px solid;
+  border-color: #d8dbe0;
+  height: 147px;
+  left: -1px;
+  position: absolute;
+  top: -1px;
+  width: 404px;
+}
+
+.screen-4 .icon-arrow-left-3 {
+  height: 32px;
+  left: 19px;
+  position: absolute;
+  top: 74px;
+  width: 32px;
+}
+
+.screen-4 .vector-18 {
+  height: 54.00%;
+  left: 34.00%;
+  position: absolute;
+  top: 23.00%;
+  width: 30.00%;
+}
+
+.screen-4 .text-wrapper-24 {
+  align-items: center;
+  color: var(--grey);
+  display: flex;
+  font-family: "Inter", Helvetica;
+  font-size: 13px;
+  font-weight: 800;
+  height: 16px;
+  justify-content: center;
+  left: 179px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 121px;
+}
+
+.screen-4 .call-visio-3 {
+  height: 28px;
+  left: 301px;
+  position: absolute;
+  top: 76px;
+  width: 70px;
+}
+
+.screen-4 .text-wrapper-25 {
+  align-items: center;
+  color: var(--dark);
+  display: flex;
+  font-family: "Inter", Helvetica;
+  font-size: 15px;
+  font-weight: 800;
+  height: 18px;
+  justify-content: center;
+  left: 144px;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  text-align: center;
+  top: 103px;
+  white-space: nowrap;
+}
+
+.screen-4 .iphone-with-notch-3 {
+  height: 44px;
+  left: calc(50.00% - 195px);
+  position: absolute;
+  top: 0;
+  width: 390px;
+}
+
+.screen-4 .group-6 {
+  height: 47px;
+  left: 172px;
+  position: absolute;
+  top: 49px;
+  width: 47px;
+}
+
+.screen-4 .ellipse-3 {
+  background-color: #ffffff;
+  border-radius: 22.16px;
+  height: 44px;
+  left: 1px;
+  position: absolute;
+  top: 1px;
+  width: 44px;
+}
+
+.screen-4 .unnamed-3 {
+  aspect-ratio: 0.99;
+  height: 47px;
+  left: 0;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  width: 47px;
+}
+
+.screen-4 .CHAT-3 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  height: 314px;
+  left: 17px;
+  position: absolute;
+  top: 181px;
+  width: 356px;
+}
+
+.screen-4 .discussion-bubble-16 {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 51px;
+  position: relative;
+  width: 352px;
+}
+
+.screen-4 .discussion-bubble-17 {
+  align-items: center;
+  background-color: #e9e9eb;
+  border-radius: 0px 24px 24px 8px;
+  display: inline-flex;
+  flex: 0 0 auto;
+  padding: 16px 18px;
+  position: relative;
+}
+
+.screen-4 .text-wrapper-26 {
+  color: var(--dark);
+  font-family: "Inter", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1.00px;
+  position: relative;
+  white-space: nowrap;
+  width: fit-content;
+}
+
+.screen-4 .discussion-bubble-18 {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 70px;
+  margin-left: 4px;
+  position: relative;
+  width: 352px;
+}
+
+.screen-4 .discussion-bubble-19 {
+  align-items: center;
+  background-color: var(--primary);
+  border-radius: 24px 0px 8px 24px;
+  display: flex;
+  flex: 0 0 auto;
+  padding: 16px 18px;
+  position: relative;
+  width: 303px;
+}
+
+.screen-4 .text-wrapper-27 {
+  color: var(--white);
+  font-family: "Inter", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 19px;
+  margin-right: -27.00px;
+  margin-top: -1.00px;
+  position: relative;
+  width: 294px;
+}
+
+.screen-4 .discussion-bubble-20 {
+  align-items: center;
+  background-color: #e9e9eb;
+  border-radius: 0px 24px 24px 8px;
+  display: inline-flex;
+  height: 70px;
+  padding: 16px 18px;
+  position: relative;
+  width: 285px;
+}
+
+.screen-4 .wollten-die-die-3 {
+  color: var(--dark);
+  font-family: "Inter", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-top: -1.00px;
+  position: relative;
+  width: fit-content;
+}
+
+.screen-4 .discussion-bubble-21 {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 51px;
+  margin-left: 4px;
+  position: relative;
+  width: 352px;
+}
+
+.screen-4 .discussion-bubble-22 {
+  align-items: center;
+  background-color: var(--primary);
+  border-radius: 24px 0px 8px 24px;
+  display: flex;
+  flex: 0 0 auto;
+  padding: 16px 18px;
+  position: relative;
+  width: 83px;
+}
+
+.screen-4 .text-wrapper-28 {
+  color: var(--white);
+  font-family: "Inter", Helvetica;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 19px;
+  margin-right: -247.00px;
+  margin-top: -1.00px;
+  position: relative;
+  width: 294px;
+}
+
+.screen-4 .TEXTFELD-3 {
+  height: 83px;
+  left: 0;
+  position: absolute;
+  top: 513px;
+  width: 390px;
+}
+
+.screen-4 .rectangle-9 {
+  background-color: #f5f5f5;
+  border: 1px solid;
+  border-color: #e7e7eb;
+  height: 85px;
+  left: -1px;
+  position: absolute;
+  top: -1px;
+  width: 392px;
+}
+
+.screen-4 .rectangle-10 {
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #d9d9d9;
+  border-radius: 16px;
+  height: 54px;
+  left: 52px;
+  position: absolute;
+  top: 15px;
+  width: 286px;
+}
+
+.screen-4 .button-circle-send-4 {
+  align-items: center;
+  background-color: var(--primary);
+  border-radius: 52px;
+  display: flex;
+  height: 35px;
+  justify-content: center;
+  left: 345px;
+  position: absolute;
+  top: 24px;
+  width: 35px;
+}
+
+.screen-4 .group-7 {
+  height: 18px;
+  left: 17px;
+  position: absolute;
+  top: 32px;
+  width: 18px;
+}
+
+.screen-4 .line-3 {
+  height: 18px;
+  left: 8px;
+  position: absolute;
+  top: 0;
+  width: 2px;
+}
+
+.screen-4 .line-4 {
+  height: 2px;
+  left: 0;
+  position: absolute;
+  top: 8px;
+  width: 18px;
+}
+
+.screen-4 .bleib-noch-da-und-me-instance {
+  display: flex !important;
+  left: 66px !important;
+  position: absolute !important;
+  top: 536px !important;
+}
+
+.screen-4 .bleib-noch-da-und-me-2 {
+  height: 39px !important;
+  left: unset !important;
+  position: unset !important;
+  top: unset !important;
+}
+
+.screen-4 .rectangle-11 {
+  background-color: #e8e8e8;
+  height: 271px;
+  left: 0;
+  position: absolute;
+  top: 596px;
+  width: 390px;
+}
+
+.screen-4 .action-2 {
+  align-items: center;
+  background-color: #76d1ff;
+  border-radius: 22.75px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% + 137px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 345px);
+  width: 52px;
+}
+
+.screen-4 .icon-7 {
+  height: 10.56px;
+  margin-left: -1.4px;
+  margin-top: -0.7px;
+  width: 17.88px;
+}
+
+.screen-4 .backspace-3 {
+  align-items: center;
+  background-color: #d1e5f4;
+  border-radius: 6.5px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% + 137px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 289px);
+  width: 52px;
+}
+
+.screen-4 .icon-8 {
+  height: 18.42px;
+  margin-left: -1.4px;
+  margin-top: 0.4px;
+  width: 23.9px;
+}
+
+.screen-4 .dot-3 {
+  align-items: center;
+  background-color: #d1e5f4;
+  border-radius: 6.5px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% + 99px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 345px);
+  width: 33px;
+}
+
+.screen-4 .text-wrapper-29 {
+  align-items: center;
+  color: #191c1e;
+  display: flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 17.3px;
+  font-weight: 500;
+  height: 44.96px;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-left: 1.5px;
+  margin-top: -1.0px;
+  text-align: center;
+  width: 33.04px;
+}
+
+.screen-4 .space-3 {
+  background-color: #ffffff;
+  border-radius: 6.5px;
+  height: 44px;
+  left: calc(50.00% - 95px);
+  position: absolute;
+  top: calc(50.00% + 345px);
+  width: 188px;
+}
+
+.screen-4 .comma-3 {
+  align-items: center;
+  background-color: #d1e5f4;
+  border-radius: 6.5px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% - 134px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 345px);
+  width: 33px;
+}
+
+.screen-4 .symbols-3 {
+  align-items: center;
+  background-color: #b5cad7;
+  border-radius: 22.75px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% - 192px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 345px);
+  width: 52px;
+}
+
+.screen-4 .text-wrapper-30 {
+  align-items: center;
+  color: #191c1e;
+  display: flex;
+  font-family: "Roboto", Helvetica;
+  font-size: 16.2px;
+  font-weight: 500;
+  height: 44.96px;
+  justify-content: center;
+  letter-spacing: 0;
+  line-height: normal;
+  margin-left: 0;
+  margin-top: -1.0px;
+  text-align: center;
+  width: 52.27px;
+}
+
+.screen-4 .shift-3 {
+  align-items: center;
+  background-color: #d1e5f4;
+  border-radius: 6.5px;
+  display: flex;
+  height: 44px;
+  justify-content: center;
+  left: calc(50.00% - 192px);
+  overflow: hidden;
+  position: absolute;
+  top: calc(50.00% + 290px);
+  width: 52px;
+}
+
+.screen-4 .icon-9 {
+  height: 20.42px;
+  margin-left: -0.2px;
+  margin-top: -2.2px;
+  width: 20.81px;
+}
+
+.screen-4 .letters-3 {
+  height: 156px;
+  left: calc(50.00% - 192px);
+  position: absolute;
+  top: calc(50.00% + 178px);
+  width: 381px;
+}
+
+.screen-4 .m-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 100px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .keyboard-keys-text-5 {
+  font-size: 26px !important;
+  height: 44.42px !important;
+  margin-left: 1.5px !important;
+  margin-top: -1.5px !important;
+  width: 33.04px !important;
+}
+
+.screen-4 .n-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 61px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .b-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 22px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .v-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 17px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .c-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 55px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .x-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 94px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .z-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 133px) !important;
+  position: absolute !important;
+  top: calc(50.00% + 34px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .l-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 138px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .k-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 100px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .j-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 61px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .h-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 22px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .g-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 17px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .f-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 55px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .d-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 94px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .s-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 133px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .a-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 171px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 22px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .p-4 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 158px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .keyboard-keys-text-6 {
+  font-size: 26px !important;
+  height: 44px !important;
+  left: calc(50.00% - 16px) !important;
+  top: calc(50.00% - 23px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .keyboard-keys-text-7 {
+  font-size: 11.4px !important;
+  height: 15px !important;
+  width: 15px !important;
+}
+
+.screen-4 .o-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 119px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .i-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 80px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .u-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 41px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .y-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% + 3px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .t-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 36px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .r-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 74px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .e-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 113px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .w-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 152px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}
+
+.screen-4 .q-3 {
+  border-radius: 6.5px !important;
+  height: 44px !important;
+  left: calc(50.00% - 191px) !important;
+  position: absolute !important;
+  top: calc(50.00% - 78px) !important;
+  width: 33px !important;
+}

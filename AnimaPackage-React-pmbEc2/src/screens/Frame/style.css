@@ -1,0 +1,116 @@
+.frame {
+  display: flex;
+  min-height: 72.0px;
+  min-width: 335px;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.frame .ANRUF-wrapper {
+  display: flex;
+  height: 72px;
+  margin-left: 391px;
+  margin-top: 987px;
+  width: 335px;
+}
+
+.frame .ANRUF {
+  flex: 1;
+  position: relative;
+  width: 335px;
+}
+
+.frame .rectangle-33 {
+  background-color: #0e9ab9;
+  border-radius: 20px;
+  box-shadow: 0px 0px 131px -1px #8477774c;
+  height: 98.61%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.frame .group-9 {
+  height: 65.28%;
+  left: 11.94%;
+  position: absolute;
+  top: 18.06%;
+  width: 48.96%;
+}
+
+.frame .text-wrapper-40 {
+  color: #ffffff;
+  font-family: "Barlow", Helvetica;
+  font-size: 20px;
+  font-weight: 500;
+  height: 34.04%;
+  left: 0;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 0;
+  white-space: nowrap;
+  width: 97.56%;
+}
+
+.frame .text-wrapper-41 {
+  color: #ffffff;
+  font-family: "Barlow", Helvetica;
+  font-size: 13px;
+  font-weight: 500;
+  height: 40.43%;
+  left: 0;
+  letter-spacing: 0;
+  line-height: normal;
+  position: absolute;
+  top: 59.57%;
+  width: 95.73%;
+}
+
+.frame .group-10 {
+  background-color: #ec2121;
+  border-radius: 23.69px;
+  height: 65.81%;
+  left: 64.18%;
+  position: absolute;
+  top: 13.89%;
+  width: 14.15%;
+}
+
+.frame .fluent-call-end-2 {
+  height: 53.33%;
+  left: 22.67%;
+  position: relative;
+  top: 22.67%;
+  width: 53.33%;
+}
+
+.frame .vector-27 {
+  height: 32.47%;
+  left: 9.99%;
+  position: absolute;
+  top: 32.52%;
+  width: 80.01%;
+}
+
+.frame .group-11 {
+  background-color: #10d91e;
+  border-radius: 23.69px;
+  display: block;
+  height: 65.81%;
+  left: 81.14%;
+  position: absolute;
+  top: 13.63%;
+  transform: rotate(-135.00deg);
+  width: 14.15%;
+}
+
+.frame .vector-28 {
+  height: 65.71%;
+  left: 17.89%;
+  position: absolute;
+  top: 20.26%;
+  transform: rotate(135.00deg);
+  width: 64.40%;
+}
